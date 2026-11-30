@@ -1,0 +1,13 @@
+flowchart TD
+    Q[Question utilisateur] --> A[Agent orchestrateur]
+    A -->|search_cases query k| I[Index TF-IDF]
+    I -->|affaires candidates| A
+    A -->|read_case case_id| D[Corpus jurisprudence]
+    D -->|décision complète| A
+    A --> P[Recherche de passages]
+    P --> V{Preuves suffisantes ?}
+    V -->|Non| R[Reformuler ou arrêter]
+    R --> A
+    V -->|Oui| L[LLM local Ollama, optionnel]
+    L --> F[Réponse avec citations]
+    F --> T[Trace opérationnelle]
