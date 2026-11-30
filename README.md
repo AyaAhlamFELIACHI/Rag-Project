@@ -87,5 +87,3 @@ Le RAG simple reste préférable pour une question courte et directement répond
 pytest -q
 ```
 
-## 10. À personnaliser avant le rendu
-Le TP3 demande de repartir de votre application TP2. Vous avez fourni le sujet du TP2, mais pas son code. Ce projet est donc une implémentation autonome compatible avec le même dataset, et non une modification vérifiée de votre backend TP2. Si vous avez déjà un index, un backend ou une interface TP2, remplacez le chargement/indexation par vos composants existants.
